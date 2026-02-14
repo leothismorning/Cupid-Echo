@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cupid-Echo Long-distance Haptic Emotional Interaction System - Slides</title>
+    <style>
+        /* 1. Print and Base Layout Settings */
+        @page {
+            size: 1280px 720px;
+            margin: 0;
+        }
+
+        body {
+            margin: 0;
+            padding: 40px 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #e0e0e0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Container for each slide */
+        .slide {
+            width: 1280px;
+            min-height: 720px; 
+            overflow: hidden;
+            position: relative;
+            background: #fffaf5; 
+            margin-bottom: 40px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+            page-break-after: always;
+            display: flex;
+            flex-direction: column;
+            padding: 50px 80px;
+            box-sizing: border-box;
+            flex-shrink: 0; 
+        }
+
+        /* 2. Visual Design System (Warm Orange Tone) */
+        :root {
+            --primary-orange: #ff8c00;
+            --deep-orange: #d35400;
+            --coral: #ff7f50;
+            --text-dark: #433422;
+            --text-muted: #8d6e63;
+        }
+
+        /* Background decorative circle */
+        .slide::after {
+            content: '';
+            position: absolute;
+            top: -150px;
+            right: -150px;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255, 140, 0, 0.08) 0%, transparent 70%);
+            z-index: 0;
+        }
+
+        h1, h2, h3, p, div { z-index: 1; position: relative; }
+
+        /* Title page styles */
+        .title-page {
+            height: 720px;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: radial-gradient(circle at center, #ffffff 0%, #fff4e6 100%);
+        }
+
+        .title-page h1 {
+            font-size: 90px;
+            color: var(--deep-orange);
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        .title-page .subtitle {
+            font-size: 36px;
+            color: var(--text-muted);
+            margin-top: 20px;
+            border-top: 2px solid var(--primary-orange);
+            display: inline-block;
+            padding-top: 15px;
+        }
+
+        /* Content page header styles */
+        .header {
+            font-size: 42px;
+            color: var(--deep-orange);
+            margin-bottom: 30px;
+            border-left: 12px solid var(--coral);
+            padding-left: 20px;
+            font-weight: bold;
+        }
+
+        /* Layout grid */
+        .grid-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            flex-grow: 1;
+        }
+
+        .info-card {
+            background: #ffffff;
+            border: 1px solid #ffe0b2;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .info-card h4 {
+            color: var(--primary-orange);
+            font-size: 20px;
+            margin: 15px 0 8px 0;
+        }
+
+        .info-card p {
+            color: var(--text-dark);
+            font-size: 15px;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        /* Adjusted image height for experimental analysis page */
+        .slide-data .image-container {
+            height: 300px; 
+        }
+
+        .image-container {
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #ffcc80;
+            background: #fff;
+            height: 220px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Three-column tiled row */
+        .tiled-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .tile {
+            text-align: center;
+        }
+
+        .tile-img {
+            height: 280px;
+            background: #fff;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #ffe0b2;
+            overflow: hidden;
+        }
+        
+        .tile-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Data display metrics */
+        .metric-box {
+            background: linear-gradient(180deg, #fff 0%, #fff3e0 100%);
+            border: 1px solid #ffcc80;
+            border-radius: 30px;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .metric-num {
+            font-size: 96px;
+            color: #ff7043;
+            font-weight: bold;
+            display: block;
+        }
+
+        .metric-label {
+            font-size: 24px;
+            color: var(--text-dark);
+            font-weight: bold;
+        }
+
+        /* Page number footer */
+        .footer {
+            position: absolute;
+            bottom: 30px;
+            right: 80px;
+            display: flex;
+            justify-content: flex-end;
+            color: #bcaaa4;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Slide 1: Title Page -->
+    <div class="slide title-page">
+        <h1>Cupid-Echo</h1>
+        <div class="subtitle">an inflatable shape changing interface for supporting
+emotional communication in long-distance relationship</div>
+        <div style="margin-top: 60px; color: var(--text-muted); font-size: 20px;">
+            Enhanced Remote Connection • Emotional Feature Mapping • Physical Haptic Interaction
+        </div>
+    </div>
+
+    <!-- Slide 2: Project Overview -->
+    <div class="slide">
+        <div class="header">Overview: Background & Solution</div>
+        <div class="grid-content" style="grid-template-columns: 1fr 1fr;">
+            <div>
+                <div class="info-card" style="margin-bottom:15px">
+                    <h4>Scenario Needs</h4>
+                    <p>Current long-distance emotional communication is overly simplistic, lacking haptic engagement. We explore how hand movements and touch aid emotional transmission.</p>
+                </div>
+                <div class="info-card" style="margin-bottom:15px">
+                    <h4>Solution</h4>
+                    <p>Developed "Cupid-Echo," a pneumatic morphing device for remote haptic interaction. Machine learning models are trained to map touch signals to emotions.</p>
+                </div>
+                <div class="info-card">
+                    <h4>Core Conclusion</h4>
+                    <p>A clear mapping exists between specific emotions and hand gestures. Morphing devices can effectively convey subtle emotional nuances.</p>
+                </div>
+            </div>
+            <div class="image-container" style="height: auto;">
+                <img src="https://pub-44bbe4813e3c492a92c15ad2f4fccbd0.r2.dev/ppt1.png" alt="">
+            </div>
+        </div>
+        <div class="footer"><span>02</span></div>
+    </div>
+
+    <!-- Slide 3: System Design -->
+    <div class="slide">
+        <div class="header">System Design: From Concept to Reality</div>
+        <div class="tiled-row">
+            <div class="tile">
+                <div class="tile-img">
+                    <img src="https://pub-44bbe4813e3c492a92c15ad2f4fccbd0.r2.dev/ppt2.png" alt="[Image of Hand-drawn Design]">
+                </div>
+                <h3 style="color:var(--deep-orange)">Concept Sketch</h3>
+                <p style="color:var(--text-muted)">Portable & Smartphone-Integrated Design</p>
+            </div>
+            <div class="tile">
+                <div class="tile-img">
+                    <img src="https://pub-44bbe4813e3c492a92c15ad2f4fccbd0.r2.dev/ppt3.png" alt="[Image of 3D Modeling]">
+                </div>
+                <h3 style="color:var(--deep-orange)">3D Modeling</h3>
+                <p style="color:var(--text-muted)">Warm, Mascot-like Aesthetic to Encourage Squeezing</p>
+            </div>
+            <div class="tile">
+                <div class="tile-img">
+                    <img src="https://pub-44bbe4813e3c492a92c15ad2f4fccbd0.r2.dev/ppt4.png" alt="">
+                </div>
+                <h3 style="color:var(--deep-orange)">Physical Prototype</h3>
+                <p style="color:var(--text-muted)">Integrated TPU Airbags & Pressure Sensors</p>
+            </div>
+        </div>
+        <div class="footer"><span>03</span></div>
+    </div>
+
+    <!-- Slide 4: Experimental Analysis -->
+    <div class="slide slide-data">
+        <div class="header">Experimental Data: Mapping Haptic Semantics</div>
+        <div class="grid-content" style="grid-template-columns: 1fr 1fr; grid-template-rows: auto auto; gap: 20px; padding-bottom: 60px;">
+            <div class="info-card">
+                <div class="image-container">
+                    <img src="https://pub-44bbe4813e3c492a92c15ad2f4fccbd0.r2.dev/ppt5.png" alt="">
+                </div>
+                <h4>1. Emotional Induction Study</h4>
+                <p>Recorded interaction data from 50+ participants under standardized audiovisual emotional stimuli.</p>
+            </div>
+            <div class="info-card">
+                <div class="image-container">
+                    <img src="https://pub-44bbe4813e3c492a92c15ad2f4fccbd0.r2.dev/ppt6.png" alt="">
+                </div>
+                <h4>2. Recognition Accuracy</h4>
+                <p>Trained ML models reached a stable <strong>80%</strong> accuracy in identifying four typical emotional states from touch signals.</p>
+            </div>
+            <div class="info-card">
+                <div class="image-container">
+                    <img src="https://pub-44bbe4813e3c492a92c15ad2f4fccbd0.r2.dev/ppt7.png" alt="[Image of Feature Extraction]">
+                </div>
+                <h4>3. Key Feature Extraction</h4>
+                <p>Identified pressure peaks, mean values, and frequency as the most influential features for semantic mapping.</p>
+            </div>
+            <div class="info-card" style="border-left: 8px solid var(--coral);">
+                <div class="image-container">
+                    <img src="https://pub-44bbe4813e3c492a92c15ad2f4fccbd0.r2.dev/ppt8.png" alt="">
+                </div>
+                <h4>4. Haptic Emotional Semantics</h4>
+                <p><strong>Positive:</strong> High frequency, light and active touch.<br><strong>Negative:</strong> Low frequency, but with high single-point pressure peaks.</p>
+            </div>
+        </div>
+        <div class="footer"><span>04</span></div>
+    </div>
+
+    <!-- Slide 5: Results -->
+    <div class="slide">
+        <div class="header">Results & Quantitative Impact</div>
+        <div class="tiled-row" style="margin-top: 50px;">
+            <div class="metric-box">
+                <span class="metric-num">80%</span>
+                <span class="metric-label">Recognition Accuracy</span>
+            </div>
+            <div class="metric-box">
+                <span class="metric-num">87%</span>
+                <span class="metric-label">User Acceptance</span>
+            </div>
+            <div class="metric-box">
+                <span class="metric-num">84%</span>
+                <span class="metric-label">Intention to Use</span>
+            </div>
+        </div>
+        <div class="footer"><span>05</span></div>
+    </div>
+
+    <!-- Slide 6: Conclusion & Future Work -->
+    <div class="slide">
+        <div class="header">Contributions & Future Outlook</div>
+        <div style="flex-grow: 1;">
+            <div class="info-card" style="border-left: 10px solid var(--primary-orange); margin-bottom: 25px;">
+                <h4 style="font-size:24px">Research Contributions</h4>
+                <p style="font-size:18px; line-height: 1.6;">1. Designed a remote interaction device achieving real-time emotional synchronization via physical morphing.<br>2. Established a quantitative mapping model between haptic features and human emotional states.</p>
+            </div>
+            <div class="info-card" style="border-left: 10px solid var(--coral); background: #fffcf8;">
+                <h4 style="font-size:24px">Future Work: From Connection to Productivity</h4>
+                <p style="font-size:18px; line-height: 1.6; color: var(--text-dark);">
+                    <strong>1. Hardware Integration:</strong> Further miniaturize components to embed into smartphone cases or wearable devices.<br>
+                    <strong>2. Productivity Optimization:</strong> Explore haptic feedback applications in remote collaboration and professional training to reduce cognitive load and optimize task efficiency.</strong><br>
+                    <strong>3. Ecosystem Expansion:</strong> Build a broader semantic library of emotions and task triggers to create a multi-sensory interactive ecosystem.
+                </p>
+            </div>
+        </div>
+        <div class="footer"><span>06</span></div>
+    </div>
+
+</body>
+</html>
